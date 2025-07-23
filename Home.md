@@ -1,0 +1,1 @@
+Here’s all the documentation for our Summer Game. We’ll put examples of our code and we’ll save screenshots of our artwork here along with a game design document that sets out the full scope of the game.
